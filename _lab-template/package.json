@@ -1,0 +1,15 @@
+{
+  "name": "lab-template",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node src/index.js",
+    "test": "node --test || jest"
+  },
+  "devDependencies": {
+    "eslint": "^9.11.0",
+    "prettier": "^3.3.3",
+    "jest": "^29.7.0"
+  }
+}
